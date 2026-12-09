@@ -1,21 +1,237 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ce Noah Yao</title>
   <style>
-    body { font-family: sans-serif; max-width: 720px; margin: 60px auto; padding: 0 20px; line-height: 1.7; color: #222; }
-    h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
-    a { color: #0969da; text-decoration: none; }
+    :root {
+      --bg-color: #0b0b0b;
+      --nav-bg: #141414;
+      --text-main: #f0f0f0;
+      --text-muted: #a0a0a0;
+      --border-color: #262626;
+      --accent-color: #58a6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+    }
+
+    /* 上部ナビゲーションバー */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--nav-bg);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .site-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--text-main);
+    }
+
+    /* メインコンテンツエリア */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border-color);
+      scroll-margin-top: 60px;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    /* Home セクション（参考画像のレイアウトを再現） */
+    #home {
+      padding-top: 90px;
+      padding-bottom: 90px;
+    }
+
+    .profile-photo {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 28px;
+      background-color: #1f1f1f;
+      display: block;
+    }
+
+    .welcome-text {
+      font-size: 1.15rem;
+      color: var(--text-main);
+    }
+
+    /* 各セクション見出し */
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      color: var(--text-main);
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: #d4d4d4;
+    }
+
+    /* Publications リスト */
+    .pub-list {
+      list-style: none;
+    }
+
+    .pub-item {
+      margin-bottom: 20px;
+      padding-left: 16px;
+      border-left: 2px solid var(--border-color);
+    }
+
+    .pub-title {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .pub-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* リンク装飾 */
+    a.inline-link {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    a.inline-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-color);
+    }
+
+    @media (max-width: 600px) {
+      .nav-container {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav ul {
+        gap: 18px;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>Ce Noah Yao</h1>
-  <p>Welcome to my personal website.</p>
-  <h2>Links</h2>
-  <ul>
-    <li><a href="https://github.com/cenoahyao">GitHub</a></li>
-  </ul>
+
+  <!-- 上部ナビゲーション -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="site-title">cenoahyao</a>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home">
+      <img src="profile.jpg" alt="Ce Noah Yao" class="profile-photo">
+      <p class="welcome-text">Welcome to the website of Ce Noah Yao.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        Here you can write a brief introduction about your background, research interests, and current affiliation.
+      </p>
+      <p>
+        For example, education history, engineering fields, and areas of focus.
+      </p>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Paper or Preprint Title (2026)</div>
+          <div class="pub-meta">Authors — Journal / Preprint Server · <a href="#" class="inline-link">[Link]</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:your-email@example.com" class="inline-link">your-email@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/cenoahyao" target="_blank" class="inline-link">github.com/cenoahyao</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Ce Noah Yao
+  </footer>
+
 </body>
 </html>
