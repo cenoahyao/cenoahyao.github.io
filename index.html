@@ -61,13 +61,13 @@
     nav ul {
       list-style: none;
       display: flex;
-      gap: 24px;
+      gap: 20px;
     }
 
     nav a {
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       transition: color 0.2s;
     }
 
@@ -83,7 +83,7 @@
     }
 
     section {
-      padding: 80px 0;
+      padding: 72px 0;
       border-bottom: 1px solid var(--border-color);
       scroll-margin-top: 60px;
     }
@@ -126,23 +126,23 @@
       color: var(--text-body);
     }
 
-    /* Publications / Patents リスト */
-    .pub-list {
+    /* リスト共通スタイル */
+    .item-list {
       list-style: none;
     }
 
-    .pub-item {
+    .list-item {
       margin-bottom: 20px;
       padding-left: 16px;
       border-left: 2px solid var(--border-color);
     }
 
-    .pub-title {
+    .item-title {
       font-weight: 600;
       color: var(--text-main);
     }
 
-    .pub-meta {
+    .item-meta {
       font-size: 0.9rem;
       color: var(--text-muted);
     }
@@ -170,7 +170,7 @@
       border-top: 1px solid var(--border-color);
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 720px) {
       .nav-container {
         flex-direction: column;
         gap: 12px;
@@ -178,7 +178,7 @@
       nav ul {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 16px;
+        gap: 14px;
       }
     }
   </style>
@@ -193,6 +193,8 @@
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#patents">Patents</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -216,35 +218,69 @@
       </p>
     </section>
 
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="item-list">
+        <li class="list-item">
+          <div class="item-title">Sumitomo Heavy Industries, Ltd.</div>
+          <div class="item-meta">Engineer · Present</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="item-list">
+        <li class="list-item">
+          <div class="item-title">Master of Science in Computer Science (M.S.C.S.)</div>
+          <div class="item-meta">University of Colorado Boulder, College of Engineering &amp; Applied Science · Aug 2025 – Present</div>
+        </li>
+        <li class="list-item">
+          <div class="item-title">Master of Engineering in Engineering Management (M.E.)</div>
+          <div class="item-meta">University of Colorado Boulder, College of Engineering &amp; Applied Science · Jun 2023 – Oct 2024</div>
+        </li>
+        <li class="list-item">
+          <div class="item-title">Master of Science in Electrical Engineering (M.S.E.E.)</div>
+          <div class="item-meta">Colorado Technical University · Oct 2016 – Dec 2017</div>
+        </li>
+        <li class="list-item">
+          <div class="item-title">Bachelor of Science in Electrical Engineering (B.S.E.E.)</div>
+          <div class="item-meta">California State University, Long Beach · Aug 2009 – Jul 2015</div>
+        </li>
+      </ul>
+    </section>
+
     <!-- Publications -->
     <section id="publications">
       <h2>Publications</h2>
-      <ul class="pub-list">
-        <li class="pub-item">
-          <div class="pub-title">Technical and Organizational Barriers to AI and Automation Implementation Maturity: Evidence from Japanese Manufacturing (2026)</div>
-          <div class="pub-meta">C. N. Yao — Preprints.org · <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Scholar]</a></div>
+      <ul class="item-list">
+        <li class="list-item">
+          <div class="item-title">Technical and Organizational Barriers to AI and Automation Implementation Maturity: Evidence from Japanese Manufacturing (2026)</div>
+          <div class="item-meta">C. N. Yao — Preprints.org · <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Scholar]</a></div>
         </li>
-        <li class="pub-item">
-          <div class="pub-title">Advanced AC Equivalent Circuit Modeling of PWM Converters Using Averaged and State-Space Techniques (2025)</div>
-          <div class="pub-meta">A. C. Yao — <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Scholar]</a></div>
+        <li class="list-item">
+          <div class="item-title">Advanced AC Equivalent Circuit Modeling of PWM Converters Using Averaged and State-Space Techniques (2025)</div>
+          <div class="item-meta">A. C. Yao — <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Scholar]</a></div>
         </li>
-        <li class="pub-item">
-          <div class="pub-title">Equilibrium Analysis and Design Optimization of Power Converters: Principles, Challenges, and Future Directions (2025)</div>
-          <div class="pub-meta">A. C. Yao — Preprints.org · <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Scholar]</a></div>
+        <li class="list-item">
+          <div class="item-title">Equilibrium Analysis and Design Optimization of Power Converters: Principles, Challenges, and Future Directions (2025)</div>
+          <div class="item-meta">A. C. Yao — Preprints.org · <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Scholar]</a></div>
         </li>
       </ul>
       <p class="section-note">
-        Full list available on <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">Google Scholar</a>.
+        Full list available on <a href="https://scholar.google.com/citations?user=IYFqXJcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-link">Google Scholar</a> and <a href="https://researchmap.jp/R000100812" target="_blank" rel="noopener noreferrer" class="inline-link">researchmap</a>.
       </p>
     </section>
 
     <!-- Patents -->
     <section id="patents">
       <h2>Patents</h2>
-      <ul class="pub-list">
-        <li class="pub-item">
-          <div class="pub-title">Eccentric oscillating gear device (2025)</div>
-          <div class="pub-meta">Ce Yao, Sebastian Markert — Japan Patent No. JP7654522 (Assignee: Sumitomo Heavy Industries, Ltd.) · <a href="https://patents.google.com/patent/JP7654522B2/en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Patents]</a></div>
+      <ul class="item-list">
+        <li class="list-item">
+          <div class="item-title">Eccentric oscillating gear device (2025)</div>
+          <div class="item-meta">Ce Yao, Sebastian Markert — Japan Patent No. JP7654522 (Assignee: Sumitomo Heavy Industries, Ltd.) · <a href="https://patents.google.com/patent/JP7654522B2/en" target="_blank" rel="noopener noreferrer" class="inline-link">[Google Patents]</a></div>
         </li>
       </ul>
     </section>
@@ -254,6 +290,7 @@
       <h2>Contact</h2>
       <p>LinkedIn: <a href="https://www.linkedin.com/in/あなたのID/" target="_blank" rel="noopener noreferrer" class="inline-link">linkedin.com/in/あなたのID</a></p>
       <p>GitHub: <a href="https://github.com/cenoahyao" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/cenoahyao</a></p>
+      <p>researchmap: <a href="https://researchmap.jp/R000100812" target="_blank" rel="noopener noreferrer" class="inline-link">researchmap.jp/R000100812</a></p>
     </section>
   </main>
 
