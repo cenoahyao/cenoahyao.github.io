@@ -61,7 +61,7 @@
     nav ul {
       list-style: none;
       display: flex;
-      gap: 28px;
+      gap: 24px;
     }
 
     nav a {
@@ -126,7 +126,7 @@
       color: var(--text-body);
     }
 
-    /* Publications リスト */
+    /* Publications / Patents リスト */
     .pub-list {
       list-style: none;
     }
@@ -171,7 +171,9 @@
         gap: 12px;
       }
       nav ul {
-        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
       }
     }
   </style>
@@ -187,6 +189,7 @@
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#publications">Publications</a></li>
+          <li><a href="#patents">Patents</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -218,6 +221,17 @@
         <li class="pub-item">
           <div class="pub-title">Paper or Preprint Title (2026)</div>
           <div class="pub-meta">Authors — Journal / Preprint Server · <a href="#" class="inline-link">[Link]</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Patents -->
+    <section id="patents">
+      <h2>Patents</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Patent Title (2026)</div>
+          <div class="pub-meta">Inventors — Patent / Application No. (e.g., JP2026-XXXXXX / US Patent No. X,XXX,XXX) · <a href="#" class="inline-link">[Link]</a></div>
         </li>
       </ul>
     </section>
